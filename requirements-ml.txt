@@ -1,0 +1,5 @@
+-r requirements.txt
+# Install the appropriate PyTorch build for the target CPU/CUDA environment.
+torch
+mace-torch
+# PACMAN and the LAMMPS Python/shared library must be installed separately.

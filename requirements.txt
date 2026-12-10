@@ -1,0 +1,5 @@
+# Analysis, plotting and structure IO. MD backends are installed separately.
+numpy>=1.24,<3
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+ase>=3.23,<4
