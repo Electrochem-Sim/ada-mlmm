@@ -1,0 +1,7 @@
+# Source-level PACMAN adapter; install in an environment suitable for the host.
+numpy>=1.24,<3
+torch>=2.5
+ase>=3.23,<4
+pymatgen>=2024.1
+PyCifRW>=4.4.6,<6
+tqdm>=4.15
